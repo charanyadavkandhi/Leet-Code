@@ -246,6 +246,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0002-add-two-numbers) |
+| [0029-divide-two-integers](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0029-divide-two-integers) |
 | [0067-add-binary](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0067-add-binary) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -595,6 +596,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0029-divide-two-integers) |
 | [0067-add-binary](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0067-add-binary) |
 | [1009-complement-of-base-10-integer](https://github.com/charanyadavkandhi/Leet-Code/tree/master/1009-complement-of-base-10-integer) |
 | [1386-cinema-seat-allocation](https://github.com/charanyadavkandhi/Leet-Code/tree/master/1386-cinema-seat-allocation) |

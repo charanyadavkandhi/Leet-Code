@@ -248,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0002-add-two-numbers) |
 | [0029-divide-two-integers](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0029-divide-two-integers) |
 | [0067-add-binary](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0067-add-binary) |
+| [0319-bulb-switcher](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0486-predict-the-winner) |
@@ -943,4 +944,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->

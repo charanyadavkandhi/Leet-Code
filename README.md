@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0035-search-insert-position) |
 | [0036-valid-sudoku](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0037-sudoku-solver) |
+| [0041-first-missing-positive](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0041-first-missing-positive) |
 | [0169-majority-element](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0179-largest-number) |
 | [0238-product-of-array-except-self](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0238-product-of-array-except-self) |
@@ -527,6 +528,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0030-substring-with-concatenation-of-all-words](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0036-valid-sudoku](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0037-sudoku-solver) |
+| [0041-first-missing-positive](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0041-first-missing-positive) |
 | [0169-majority-element](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0242-valid-anagram) |
 | [1096-brace-expansion-ii](https://github.com/charanyadavkandhi/Leet-Code/tree/master/1096-brace-expansion-ii) |

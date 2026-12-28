@@ -262,6 +262,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0002-add-two-numbers) |
 | [0029-divide-two-integers](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0029-divide-two-integers) |
+| [0043-multiply-strings](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0067-add-binary) |
 | [0319-bulb-switcher](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -390,6 +391,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0030-substring-with-concatenation-of-all-words](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0032-longest-valid-parentheses](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0032-longest-valid-parentheses) |
 | [0038-count-and-say](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0038-count-and-say) |
+| [0043-multiply-strings](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0067-add-binary) |
 | [0071-simplify-path](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0071-simplify-path) |
 | [0115-distinct-subsequences](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0115-distinct-subsequences) |
@@ -478,6 +480,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0067-add-binary) |
 | [0657-robot-return-to-origin](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0657-robot-return-to-origin) |
 | [0735-asteroid-collision](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0735-asteroid-collision) |

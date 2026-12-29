@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0037-sudoku-solver](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0037-sudoku-solver) |
 | [0041-first-missing-positive](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0042-trapping-rain-water) |
+| [0045-jump-game-ii](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0045-jump-game-ii) |
 | [0169-majority-element](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0179-largest-number) |
 | [0238-product-of-array-except-self](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0238-product-of-array-except-self) |
@@ -195,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0011-container-with-most-water) |
 | [0044-wildcard-matching](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0044-wildcard-matching) |
+| [0045-jump-game-ii](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0045-jump-game-ii) |
 | [0179-largest-number](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0179-largest-number) |
 | [0678-valid-parenthesis-string](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0678-valid-parenthesis-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -326,6 +328,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0042-trapping-rain-water) |
 | [0044-wildcard-matching](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0044-wildcard-matching) |
+| [0045-jump-game-ii](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0045-jump-game-ii) |
 | [0115-distinct-subsequences](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0115-distinct-subsequences) |
 | [0486-predict-the-winner](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0486-predict-the-winner) |
 | [0678-valid-parenthesis-string](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0678-valid-parenthesis-string) |

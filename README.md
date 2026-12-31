@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0045-jump-game-ii) |
+| [0079-word-search](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0079-word-search) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0169-majority-element](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0169-majority-element) |
@@ -406,6 +407,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0044-wildcard-matching](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0044-wildcard-matching) |
 | [0067-add-binary](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0067-add-binary) |
 | [0071-simplify-path](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0071-simplify-path) |
+| [0079-word-search](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0079-word-search) |
 | [0115-distinct-subsequences](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0115-distinct-subsequences) |
 | [0179-largest-number](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0179-largest-number) |
 | [0242-valid-anagram](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0242-valid-anagram) |
@@ -633,6 +635,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0079-word-search) |
 | [0672-bulb-switcher-ii](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/charanyadavkandhi/Leet-Code/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/charanyadavkandhi/Leet-Code/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -695,6 +698,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0036-valid-sudoku](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0037-sudoku-solver) |
+| [0079-word-search](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0079-word-search) |
 | [0835-image-overlap](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0835-image-overlap) |
 | [1254-number-of-closed-islands](https://github.com/charanyadavkandhi/Leet-Code/tree/master/1254-number-of-closed-islands) |
 | [1260-shift-2d-grid](https://github.com/charanyadavkandhi/Leet-Code/tree/master/1260-shift-2d-grid) |
@@ -802,6 +806,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0022-generate-parentheses) |
 | [0037-sudoku-solver](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0037-sudoku-solver) |
+| [0079-word-search](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0079-word-search) |
 | [0301-remove-invalid-parentheses](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0301-remove-invalid-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/charanyadavkandhi/Leet-Code/tree/master/1096-brace-expansion-ii) |
 | [1980-find-unique-binary-string](https://github.com/charanyadavkandhi/Leet-Code/tree/master/1980-find-unique-binary-string) |

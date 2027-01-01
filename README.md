@@ -337,6 +337,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0042-trapping-rain-water) |
 | [0044-wildcard-matching](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0044-wildcard-matching) |
 | [0045-jump-game-ii](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0045-jump-game-ii) |
+| [0091-decode-ways](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0091-decode-ways) |
 | [0115-distinct-subsequences](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0115-distinct-subsequences) |
 | [0486-predict-the-winner](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0486-predict-the-winner) |
 | [0678-valid-parenthesis-string](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0678-valid-parenthesis-string) |
@@ -411,6 +412,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0067-add-binary) |
 | [0071-simplify-path](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0071-simplify-path) |
 | [0079-word-search](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0079-word-search) |
+| [0091-decode-ways](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0091-decode-ways) |
 | [0115-distinct-subsequences](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0115-distinct-subsequences) |
 | [0179-largest-number](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0179-largest-number) |
 | [0242-valid-anagram](https://github.com/charanyadavkandhi/Leet-Code/tree/master/0242-valid-anagram) |
